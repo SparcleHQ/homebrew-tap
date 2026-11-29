@@ -1,7 +1,7 @@
 cask "bolt" do
-  version "0.1.184"
-  sha256 arm:   "739de5edc53ed678b4b5c43c13d5a390ed64e621af804b8a17a0a4894e9b3028",
-         intel: "362cbc2ef366d8780ee1cdeb8f90d314e2302ea1d9e541385ecf5adcc7c1a092"
+  version "0.1.185"
+  sha256 arm:   "2e4d37ad178e2968ed63c4719d046d3ff81e37511898efebe021ba2ec2ab1050",
+         intel: "b77e38338adef78035258bad7809eb9fd8edfa3397c08a49a5490ecd9dbe8bc4"
 
   url "https://github.com/SparcleHQ/sparcle.app/releases/download/v#{version}/Bolt-Enterprise-#{version}-#{Hardware::CPU.arm? ? "aarch64" : "x86_64"}-apple-darwin.dmg"
   name "Bolt"
