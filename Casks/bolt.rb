@@ -1,12 +1,12 @@
 cask "bolt" do
-  version "0.1.192"
-  sha256 arm:   "117382deb33873fbf833ce0321e237a961cbbee7ee9770afaba285293dd51b96",
-         intel: "3a3923259fdafcad72ca0886eb4e53651b27d1ed283d0540f54bdba8f6a563c7"
+  version "1.0.0"
+  sha256 arm:   "5682152d7849a9280e279475be521ce0079d2ea8598785937377da97b3a63dfa",
+         intel: "237e1f15e6ad42675cfc36a8e068fbbe1e28f50972d1bcb1d172fa5d81ab70cb"
 
   url "https://github.com/SparcleHQ/sparcle.app/releases/download/v#{version}/Bolt-Enterprise-#{version}-#{Hardware::CPU.arm? ? "aarch64" : "x86_64"}-apple-darwin.dmg"
-  name "Boltex by Sparcle"
-  desc "Local-first desktop workspace by Sparcle with on-device masking"
-  homepage "https://sparcle.app/boltex/"
+  name "Bolt"
+  desc "Local-first AI workspace with governed data egress"
+  homepage "https://sparcle.app/"
 
   # Bolt ships a Tauri updater and updates itself in place. Without this, Homebrew treats a
   # self-updated app as drift and `brew upgrade` reinstalls over it — two updaters fighting
