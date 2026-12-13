@@ -1,4 +1,4 @@
-cask "bolt" do
+cask "boltex" do
   version "1.0.0"
   sha256 arm:   "5682152d7849a9280e279475be521ce0079d2ea8598785937377da97b3a63dfa",
          intel: "237e1f15e6ad42675cfc36a8e068fbbe1e28f50972d1bcb1d172fa5d81ab70cb"
