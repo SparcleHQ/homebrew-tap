@@ -1,7 +1,7 @@
 cask "boltex" do
-  version "1.0.8"
-  sha256 arm:   "c732a298e3c9f4543f59579fd60c095bf56a18c4bb7778fc468dec24926ade7a",
-         intel: "f0fc4bfdf9c2e41096bb30e56c94d806e79c67350f2edcd37452e2ab4c8557c1"
+  version "1.0.9"
+  sha256 arm:   "35e0a8ebb108b0cc75ea26a439881ff02ed3ff7ad785f34448eeb7452aecaa4a",
+         intel: "57bfaff219ee03306211523424652258849c329df750b5f76873d9b2c6e6cc5d"
 
   url "https://github.com/SparcleHQ/sparcle.app/releases/download/v#{version}/Bolt-Enterprise-#{version}-#{Hardware::CPU.arm? ? "aarch64" : "x86_64"}-apple-darwin.dmg"
   name "Boltex by Sparcle"
